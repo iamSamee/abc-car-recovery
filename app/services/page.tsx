@@ -3,8 +3,8 @@ import SitePage from "@/components/SitePage";
 import { services } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Our Services | Recovery, Towing, Garage Services & MOT | ABC",
-  description: "Breakdown and accident recovery, car towing, jumpstarts, vehicle transport, garage services and MOT testing in Birmingham.",
+  title: "Our Services | Recovery, Towing & MOT | ABC",
+  description: "Breakdown and accident recovery, car towing, jumpstarts, vehicle transport and MOT testing in Birmingham.",
   alternates: { canonical: "/services/" },
 };
 
@@ -13,7 +13,7 @@ export default function ServicesPage() {
     <SitePage
       path="/services/"
       eyebrow="Our services"
-      title="Recovery, towing & garage services."
+      title="Recovery, towing & MOT testing."
       lead="From a flat battery at the roadside to a non-runner that needs towing across the country — one local team, one call."
     >
       <div className="card-grid">

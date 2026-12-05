@@ -53,7 +53,6 @@ export const trust = [
 
 // Garage-side services, shown on every page after the recovery services.
 export const extraServices = [
-  { tag: "Garage", title: "Garage Services", body: "Servicing, diagnostics and repairs. We can collect your car, fix it and bring it back to you." },
   { tag: "Garage", title: "MOT Testing", body: "MOT tests for cars and vans, with collection and drop-off available so you don't lose your day." },
 ];
 
