@@ -31,7 +31,7 @@ export const footerLinks = [
 
 // Google Business Profile rating — update when it changes.
 export const RATING = "4.9";
-export const REVIEW_COUNT = 59;
+export const REVIEW_COUNT = "60+";
 
 export const navLinks = [
   { label: "Home", href: "/" },
