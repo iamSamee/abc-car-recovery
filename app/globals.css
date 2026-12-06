@@ -80,9 +80,10 @@ h1, h2, h3, p { margin: 0; }
 }
 
 /* ---------- logo ---------- */
-.logo { display: inline-flex; align-items: center; background: #fff; border-radius: 6px; padding: 3px 8px; flex: none; }
-.logo__img { display: block; width: auto; height: 44px; }
-@media (max-width: 400px) { .logo__img { height: 36px; } }
+.logo { display: inline-flex; align-items: center; background: #fff; border-radius: 6px; padding: 2px 6px; flex: none; }
+.logo__img { display: block; width: auto; height: 52px; }
+@media (max-width: 400px) { .logo__img { height: 42px; } }
+.footer .logo { align-self: flex-start; }
 
 /* ---------- hero ---------- */
 .hero { background: var(--ink); color: #fff; overflow: hidden; }
