@@ -1,5 +1,5 @@
 import Script from "next/script";
-import { ADS_CALL_CONVERSION, GA4_ID, GTM_ID } from "@/lib/analytics";
+import { ADS_CALL_CONVERSION, ADS_ID, GA4_ID, GTM_ID } from "@/lib/analytics";
 import { PHONE_DISPLAY } from "@/lib/content";
 
 /**
@@ -44,7 +44,7 @@ function load(){if(done)return;done=true;
 evs.forEach(function(e){w.removeEventListener(e,load,{passive:true,capture:true})});
 var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;
 d.head.appendChild(j);
-w.gtag('js',new Date());w.gtag('config','${GA4_ID}');
+w.gtag('js',new Date());w.gtag('config','${GA4_ID}');w.gtag('config','${ADS_ID}');
 w.gtag('config','${ADS_CALL_CONVERSION}',{phone_conversion_number:'${PHONE_DISPLAY}',phone_conversion_callback:swap});
 var k=d.createElement('script');k.async=true;k.src='https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';
 d.head.appendChild(k);}
