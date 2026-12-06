@@ -31,6 +31,8 @@ const businessSchema = {
     closes: "23:59",
   },
   areaServed: ["Birmingham", "West Midlands"],
+  logo: "https://www.abccarrecoverybirmingham.com/android-chrome-512x512.png",
+  image: "https://www.abccarrecoverybirmingham.com/logo.png",
 };
 
 // Fonts are stored in the repo so the build never depends on reaching Google.
@@ -60,6 +62,17 @@ export const metadata: Metadata = {
   title: "ABC Car Recovery Birmingham | 24/7 Breakdown & Vehicle Recovery",
   description:
     "24/7 car & van breakdown recovery across Birmingham and the West Midlands. Roadside, motorway, accident or non-runner — call 07356 202939.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      // 192 is a multiple of 48, which Google Search prefers for its favicon.
+      { url: "/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
+  manifest: "/site.webmanifest",
 };
 
 export const viewport: Viewport = {

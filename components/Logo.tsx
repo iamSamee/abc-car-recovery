@@ -1,19 +1,23 @@
-export default function Logo({ href, name = "Car Recovery" }: { href?: string; name?: string }) {
-  const inner = (
-    <>
-      <span className="logo__mark" aria-hidden>
-        <span className="logo__abc">ABC</span>
-        <span className="logo__bar" />
-      </span>
-      <span className="logo__text">
-        <span className="logo__name">{name}</span>
-        <span className="logo__sub">Birmingham · 24/7</span>
-      </span>
-    </>
+import Image from "next/image";
+
+// Brand logo (public/logo.png, 500×132). The artwork is dark on white, so it sits
+// on a white badge to stay readable on the dark header and footer.
+export default function Logo({ href, priority }: { href?: string; priority?: boolean }) {
+  const img = (
+    <Image
+      src="/logo.png"
+      alt="ABC Car Recovery Birmingham"
+      width={500}
+      height={132}
+      sizes="190px"
+      className="logo__img"
+      preload={priority}
+      loading={priority ? "eager" : undefined}
+    />
   );
   return href ? (
-    <a href={href} className="logo" aria-label="ABC Car Recovery — home">{inner}</a>
+    <a href={href} className="logo" aria-label="ABC Car Recovery Birmingham — home">{img}</a>
   ) : (
-    <div className="logo">{inner}</div>
+    <div className="logo">{img}</div>
   );
 }

@@ -14,7 +14,7 @@ export default function Header() {
   return (
     <header className="header">
       <div className="container header__bar">
-        <Logo href="/" />
+        <Logo href="/" priority />
         <div className="header__actions">
           <a href={PHONE_TEL} className="btn btn--yellow header__call">
             <span className="dot" style={{ background: "var(--ink)" }} />

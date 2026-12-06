@@ -23,7 +23,7 @@ export default function LandingPage({ c }: { c: Landing }) {
       {/* Header — no nav, single conversion goal */}
       <header className="header">
         <div className="container header__bar">
-          <Logo name={c.brandName} />
+          <Logo priority />
           <a href={PHONE_TEL} className="lp-header-call">
             <span className="lp-header-call__label">Call 24/7</span>
             <span className="lp-header-call__number">{PHONE_DISPLAY}</span>

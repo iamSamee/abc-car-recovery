@@ -80,16 +80,9 @@ h1, h2, h3, p { margin: 0; }
 }
 
 /* ---------- logo ---------- */
-.logo { display: flex; align-items: center; gap: 10px; color: #fff; }
-.logo__mark {
-  width: 44px; height: 44px; background: var(--yellow); border-radius: 6px; flex: none;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-}
-.logo__abc { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 21px; line-height: 1; color: var(--ink); letter-spacing: -0.5px; }
-.logo__bar { width: 26px; height: 3px; background: var(--ink); margin-top: 3px; }
-.logo__text { display: flex; flex-direction: column; line-height: 1; }
-.logo__name { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 1.5px; text-transform: uppercase; }
-.logo__sub { font-family: var(--font-mono), monospace; font-size: 10px; letter-spacing: 1.5px; color: var(--yellow); margin-top: 4px; text-transform: uppercase; }
+.logo { display: inline-flex; align-items: center; background: #fff; border-radius: 6px; padding: 3px 8px; flex: none; }
+.logo__img { display: block; width: auto; height: 44px; }
+@media (max-width: 400px) { .logo__img { height: 36px; } }
 
 /* ---------- hero ---------- */
 .hero { background: var(--ink); color: #fff; overflow: hidden; }

@@ -2,7 +2,6 @@ import { extraServices } from "./content";
 
 export type Landing = {
   meta: { title: string; description: string; path: string };
-  brandName: string;
   whatsappText: string;
   hero: {
     pill: string;
@@ -81,7 +80,6 @@ export const carTowing: Landing = {
     description: "Need a tow truck in Birmingham? Call ABC for 24/7 car towing and an upfront quote.",
     path: "/car-towing-birmingham/",
   },
-  brandName: "Car Towing",
   whatsappText: "Hi ABC, I need a tow. Pickup:  Destination:",
   hero: {
     pill: "Tow trucks available now",
@@ -182,7 +180,6 @@ export const carBreakdownRecovery: Landing = {
     description: "Car breakdown in Birmingham? Call ABC for 24/7 car, van and accident recovery with an upfront quote.",
     path: "/car-breakdown-recovery-birmingham/",
   },
-  brandName: "Car Recovery",
   whatsappText: "Hi ABC, I need a recovery. My location is:",
   hero: {
     pill: "Recovery trucks available now",
