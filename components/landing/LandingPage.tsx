@@ -89,6 +89,34 @@ export default function LandingPage({ c }: { c: Landing }) {
           </div>
         </section>
 
+        {/* How it works */}
+        <section className="container lp-how-section">
+          <div className="how">
+            <div className="section-head" style={{ marginBottom: 0 }}>
+              <span className="eyebrow eyebrow--yellow">{c.how.eyebrow}</span>
+              <h2 className="h2">{c.how.title}</h2>
+              <p className="lead how__lead">{c.how.lead}</p>
+            </div>
+            <div className="steps">
+              {c.how.steps.map((st) => (
+                <div key={st.n} className="step">
+                  <span className="display step__n">{st.n}</span>
+                  <div className="step__text">
+                    <span className="step__title">{st.title}</span>
+                    <span className="step__body">{st.body}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div className="note">
+              <span className="note__icon" aria-hidden>!</span>
+              <span className="note__body">
+                <strong>{c.how.noteStrong}</strong> {c.how.noteBody}
+              </span>
+            </div>
+          </div>
+        </section>
+
         {/* Quote */}
         <section id="quote" className="container lp-quote-section">
           <div className="quote lp-quote">
@@ -124,33 +152,6 @@ export default function LandingPage({ c }: { c: Landing }) {
             ))}
           </div>
           <a href={PHONE_TEL} className="btn btn--yellow how__cta" style={{ marginTop: 16 }}>{c.services.cta}</a>
-        </section>
-
-        {/* How it works */}
-        <section className="container lp-how-section">
-          <div className="how">
-            <div className="section-head" style={{ marginBottom: 0 }}>
-              <span className="eyebrow eyebrow--yellow">{c.how.eyebrow}</span>
-              <h2 className="h2">{c.how.title}</h2>
-            </div>
-            <div className="steps">
-              {c.how.steps.map((st) => (
-                <div key={st.n} className="step">
-                  <span className="display step__n">{st.n}</span>
-                  <div className="step__text">
-                    <span className="step__title">{st.title}</span>
-                    <span className="step__body">{st.body}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div className="note">
-              <span className="note__icon" aria-hidden>!</span>
-              <span className="note__body">
-                <strong>{c.how.noteStrong}</strong> {c.how.noteBody}
-              </span>
-            </div>
-          </div>
         </section>
 
         {/* Why ABC */}
@@ -198,11 +199,14 @@ export default function LandingPage({ c }: { c: Landing }) {
             <h2 className="h2">Covering all of Birmingham.</h2>
             <p className="lead" style={{ maxWidth: 620 }}>{c.areas.lead}</p>
           </div>
+          <h3 className="areas__label">Where we collect</h3>
           <div className="areas">
             {c.areas.items.map((a) => (
               <span key={a} className="area">{a}</span>
             ))}
           </div>
+          <h3 className="areas__label">Where we deliver</h3>
+          <p className="lead" style={{ maxWidth: 620 }}>{c.areas.dropoff}</p>
         </section>
 
         {/* FAQ */}

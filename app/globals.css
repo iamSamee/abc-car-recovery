@@ -211,6 +211,7 @@ h1, h2, h3, p { margin: 0; }
 
 /* ---------- areas ---------- */
 .areas { display: flex; flex-wrap: wrap; gap: 8px; }
+.areas__label { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin: 22px 0 10px; }
 .area { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 10px 14px; font-size: 15px; font-weight: 500; }
 
 /* ---------- reviews ---------- */
@@ -314,7 +315,7 @@ h1, h2, h3, p { margin: 0; }
   font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center;
 }
 
-.lp-quote-section { padding-top: 40px; padding-bottom: 24px; }
+.lp-quote-section { padding-top: 24px; padding-bottom: 24px; }
 .lp-quote { padding: 24px 18px; gap: 24px; }
 .lp-urgent { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; font-size: 15px; }
 .lp-urgent__line { display: flex; gap: 8px; align-items: center; }
@@ -331,7 +332,8 @@ h1, h2, h3, p { margin: 0; }
 .success .success__call { align-self: stretch; height: 52px; font-size: 16px; margin-top: 8px; }
 
 .lp-card-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
-.lp-how-section { padding-top: 16px; padding-bottom: 40px; }
+.lp-how-section { padding-top: 40px; padding-bottom: 0; }
+.how__lead { color: #c9c9c9; margin-top: 10px; }
 .lp-how-section .how { padding: 30px 18px; gap: 22px; }
 .note { border: 1px solid #3a3a3a; border-radius: 10px; padding: 16px; display: flex; gap: 12px; align-items: flex-start; }
 .note__icon {

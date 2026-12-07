@@ -38,6 +38,7 @@ export type Landing = {
   how: {
     eyebrow: string;
     title: string;
+    lead: string;
     steps: { n: string; title: string; body: string }[];
     noteStrong: string;
     noteBody: string;
@@ -51,7 +52,8 @@ export type Landing = {
     reasons: { title: string; body: string }[];
   };
   reviewsTitle: string;
-  areas: { eyebrow: string; lead: string; items: string[] };
+  // Where we collect (pickup areas) is listed first; where we deliver comes after.
+  areas: { eyebrow: string; lead: string; items: string[]; dropoff: string };
   faq: { title: string; items: { q: string; a: string }[] };
   final: { title: string; lead: string; whatsappLabel: string };
   stickyCallLabel: string;
@@ -85,7 +87,7 @@ export const carTowing: Landing = {
     pill: "Tow trucks available now",
     title: "Car Towing Birmingham",
     highlight: "24 Hour Tow Truck",
-    lead: "Need a tow? ABC is a local Birmingham towing company offering emergency, local and long-distance car towing — to your garage, home or agreed destination. Upfront quote on the phone.",
+    lead: "Need a tow truck in Birmingham? Call or WhatsApp with your pickup postcode and destination. We'll confirm availability and give you an upfront quote for local or long-distance car towing.",
     callLabel: "Call now to arrange a tow",
     quoteLabel: "Towing quote",
     ticks: ["Upfront towing quotes", "Local & long distance", "Tow to your garage", "24 hour service"],
@@ -102,7 +104,7 @@ export const carTowing: Landing = {
   quote: {
     eyebrow: "Upfront towing quote",
     title: "Get a towing quote today.",
-    lead: "Share your pickup and destination details and we'll come back with a fixed price — local tows across Birmingham or long distance anywhere in the UK.",
+    lead: "Have your pickup postcode, drop-off postcode and vehicle type ready. Tell us if the vehicle can roll so we can confirm what equipment is needed.",
     urgent: "Need a tow right now? Calling is fastest.",
     issueLabel: "Type of tow",
     issues: ["Local tow", "Long distance", "To a garage", "Emergency"],
@@ -116,7 +118,7 @@ export const carTowing: Landing = {
     eyebrow: "Car towing service",
     title: "Local & long distance towing.",
     items: [
-      { num: "01", title: "Emergency Towing", body: "Car won't go? A tow truck is dispatched straight to you, any time of day or night." },
+      { num: "01", title: "Emergency Towing", body: "Call or WhatsApp for emergency towing in Birmingham. We'll check truck availability and give you an estimated arrival time." },
       { num: "02", title: "Local Car Towing", body: "Local car and auto towing across Birmingham and the West Midlands — to your home, garage or dealer." },
       { num: "03", title: "Long Distance Towing", body: "Car towing to any destination in the UK, with the price agreed up front." },
       { num: "04", title: "Tow To A Garage", body: "MOT, repairs or servicing — we tow your car to your garage and drop the keys." },
@@ -126,7 +128,8 @@ export const carTowing: Landing = {
   },
   how: {
     eyebrow: "How our towing works",
-    title: "A tow truck near you, fast.",
+    title: "Local Tow Truck Service in Birmingham.",
+    lead: "We pick up cars across Birmingham and the West Midlands, 24 hours a day, 7 days a week. Send your pickup postcode and we'll check which truck is nearest, then confirm your price and estimated arrival time before we set off.",
     steps: [
       { n: "1", title: "Call or WhatsApp", body: "Share pickup and destination details, plus your vehicle make and model." },
       { n: "2", title: "Get your upfront quote", body: "We confirm the towing price and ETA, then send the nearest tow truck." },
@@ -152,8 +155,9 @@ export const carTowing: Landing = {
   reviewsTitle: "What customers say",
   areas: {
     eyebrow: "Towing near me",
-    lead: "Local tow trucks across Birmingham and the West Midlands, plus long-distance towing to any destination in the UK.",
-    items: [...baseAreas, "UK-wide long distance"],
+    lead: "We pick up from anywhere in Birmingham and the West Midlands, including:",
+    items: baseAreas,
+    dropoff: "Anywhere in the UK — your home, a garage, a dealer or another agreed address. Local and long-distance tows are both quoted up front.",
   },
   faq: {
     title: "Towing questions",
@@ -185,7 +189,7 @@ export const carBreakdownRecovery: Landing = {
     pill: "Recovery trucks available now",
     title: "Car Recovery Birmingham",
     highlight: "24/7 Breakdown Recovery",
-    lead: "Broken down? Call ABC for emergency car recovery, van recovery and vehicle recovery anywhere in Birmingham. Upfront quote on the phone, then a local recovery truck heads straight to you.",
+    lead: "Broken down in Birmingham? Call for 24-hour car or van recovery. Share your pickup postcode, vehicle details and destination for an upfront quote and an estimated arrival time.",
     callLabel: "Call now for recovery",
     quoteLabel: "Get a quote",
     ticks: ["Upfront recovery quotes", "Cars & vans", "Accident recovery", "Any destination"],
@@ -226,7 +230,8 @@ export const carBreakdownRecovery: Landing = {
   },
   how: {
     eyebrow: "Broken down? Here's what happens",
-    title: "A recovery truck near you, fast.",
+    title: "Local Recovery Truck in Birmingham.",
+    lead: "We collect cars and vans across Birmingham, including vehicles that won't start. Tell us where the vehicle is, whether it can roll, and where it needs to go.",
     steps: [
       { n: "1", title: "Call or WhatsApp", body: "Share your location and vehicle details — drop a pin if you're unsure where you are." },
       { n: "2", title: "Get your upfront quote", body: "We confirm the price and ETA, then dispatch the nearest recovery truck." },
@@ -252,8 +257,9 @@ export const carBreakdownRecovery: Landing = {
   reviewsTitle: "Rescued drivers say",
   areas: {
     eyebrow: "Recovery near me",
-    lead: "Local trucks across Birmingham and the West Midlands, including the M5, M6, M42 and M6 Toll. Recovery to any destination in the UK.",
+    lead: "We collect from anywhere in Birmingham and the West Midlands, including the M5, M6, M42 and M6 Toll:",
     items: [...baseAreas, "M6 / M5 / M42"],
+    dropoff: "Anywhere in the UK — your home, a garage, a dealer or another address you choose.",
   },
   faq: {
     title: "Recovery questions",
