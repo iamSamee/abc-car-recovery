@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import SitePage from "@/components/SitePage";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
-import { ADDRESS_ONE_LINE, COMPANY_NAME, COMPANY_NUMBER, EMAIL, PHONE_DISPLAY, REGISTERED_OFFICE } from "@/lib/content";
+import { ADDRESS_ONE_LINE, COMPANY_NAME, COMPANY_NUMBER, EMAIL, PHONE_DISPLAY } from "@/lib/content";
 import { GA4_ID, GTM_ID } from "@/lib/analytics";
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export default function PrivacyPage() {
         <h2>Who we are</h2>
         <p>
           This website is run by {COMPANY_NAME} (&ldquo;ABC&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), a company registered in
-          England and Wales with company number {COMPANY_NUMBER}. Our registered office is {REGISTERED_OFFICE}, and we operate
+          England and Wales with company number {COMPANY_NUMBER}, operating
           from {ADDRESS_ONE_LINE}. We are the data controller for the personal information described in this policy.
           For any privacy question or request, email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> or call {PHONE_DISPLAY}.
         </p>
